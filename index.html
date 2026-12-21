@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sijie Wang · 王思杰 | Academic Homepage</title>
+  <meta name="description" content="Sijie Wang, Ph.D. student at Harbin Institute of Technology, Shenzhen. Research on distributed training, diffusion model inference and reinforcement learning.">
+  <link rel="alternate" hreflang="zh-CN" href="zh.html">
+  <link rel="alternate" hreflang="en" href="index.html">
+  <link rel="icon" href="assets/monogram.svg">
+  <link rel="preload" href="assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script>try{if(localStorage.getItem('sijie-theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="main.js"></script>
+</head>
+<body id="home">
+  <a href="#about" class="skip">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <nav aria-label="Main navigation">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#publications" >Publications</a>
+        <a href="#education" >Education</a>
+      </nav>
+      <div class="switches">
+        <a class="language" href="zh.html" hreflang="zh-CN" lang="zh-CN"><svg class="icon icon-globe" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.3"/><ellipse cx="12" cy="12" rx="4" ry="9.3"/><path d="M3 12h18"/></svg>中文</a>
+        <button id="theme" aria-label="Dark mode" aria-pressed="false"><svg class="icon icon-moon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 13.3A9 9 0 1 1 10.7 3.2a7 7 0 0 0 10.1 10.1Z"/></svg><svg class="icon icon-sun" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.5 1.5m11.2 11.2 1.5 1.5m0-14.2-1.5 1.5M6.4 17.6l-1.5 1.5"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <div class="wrap columns">
+    <aside aria-label="Profile">
+      <div class="portrait"><img src="assets/sijie-wang.png" width="189" height="252" alt="Sijie Wang 王思杰"></div>
+      <div class="identity">
+        <h1>Sijie Wang <span lang="zh-CN">王思杰</span></h1>
+        <p class="role">Ph.D. Student</p>
+        <p class="affiliation">Harbin Institute of Technology, <br> Shenzhen</p>
+      </div>
+      <ul class="contact">
+        <li><svg class="icon icon-location" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-8 12-8 12s-8-7-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg>Shenzhen, China</li>
+        <li><a href="mailto:szegitwong@gmail.com"><svg class="icon icon-mail" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg>szegitwong@gmail.com</a><button id="copy-email" aria-label="Copy email address" title="Copy email address"><svg class="icon icon-copy" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="13" height="14" rx="2"/><path d="M4.5 16H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v.5"/></svg></button></li>
+        <li><a class="cv" href="Sijie-Wang-CV.pdf" target="_blank" rel="noopener noreferrer"><svg class="icon icon-file" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 12h8M8 16h6"/></svg>View CV<span>PDF</span></a></li>
+      </ul>
+    </aside>
+    <main>
+      <section id="about">
+        <h2>About Me</h2>
+        <p>I’m a Ph.D. student at <a href="https://en.hitsz.edu.cn/" target="_blank" rel="noopener noreferrer">Harbin Institute of Technology, Shenzhen</a>. I study how to train and run generative models efficiently across multiple GPUs. My recent work focuses on accelerating video diffusion models and using reinforcement learning to fine-tune image and video generators.</p>
+        <p>I earned my bachelor’s degree in Computer Science and Technology at <a href="https://en.hit.edu.cn/" target="_blank" rel="noopener noreferrer">Harbin Institute of Technology</a> in 2025 and spent a semester at <a href="https://www.kaist.ac.kr/en/" target="_blank" rel="noopener noreferrer">KAIST</a> on exchange.</p>
+      </section>
+      <section id="interests">
+        <h2>Research Interests</h2>
+        <ul class="interests">
+          <li><span><svg class="icon icon-cluster" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="1.65"><rect x="7.5" y="2" width="9" height="6.5" rx="1.5"/><path d="M12 8.5v3.4m-7 3.5v-2a1.5 1.5 0 0 1 1.5-1.5h11a1.5 1.5 0 0 1 1.5 1.5v2"/><rect x="1" y="15.4" width="8.4" height="6.2" rx="1.35"/><rect x="14.6" y="15.4" width="8.4" height="6.2" rx="1.35"/></g></svg></span><div>Distributed <br>Training</div></li>
+          <li><span><svg class="icon icon-layers" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="1.65"><path d="M12 2 1.6 7 12 12l10.4-5Z" fill="currentColor" fill-opacity=".12"/><path d="M1.6 12 12 17l10.4-5M1.6 17 12 22l10.4-5"/></g></svg></span><div>Diffusion Model <br>Inference</div></li>
+          <li><span><svg class="icon icon-rl" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="1.6"><path d="M3.1 10a9.2 9.2 0 0 1 16-4L21 8m0-5v5h-5M20.9 14a9.2 9.2 0 0 1-16 4L3 16m0 5v-5h5"/><path d="m12 7.7 1.3 2.9 3.2.3-2.4 2.1.7 3.1-2.8-1.6-2.8 1.6.7-3.1-2.4-2.1 3.2-.3Z" fill="currentColor" fill-opacity=".14" stroke-width="1.3"/></g></svg></span><div><b class="long">Reinforcement Learning</b><b class="short">RL</b> <br>Post-Training</div></li>
+        </ul>
+      </section>
+      <section id="publications">
+        <h2>Selected Publications</h2>
+        
+      <article id="leangrpo" class="paper">
+        <button class="figure" data-name="LeanGRPO" data-description="Figure 1 · Training schedules for standard diffusion RL, LeanGRPO-Retain and LeanGRPO-Reweight" aria-label="Enlarge figure from LeanGRPO" aria-haspopup="dialog">
+          <img src="assets/leangrpo.png" alt="Training schedules for standard diffusion RL, LeanGRPO-Retain and LeanGRPO-Reweight" loading="eager"><svg class="icon icon-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5M7 10.5h7M10.5 7v7"/></svg>
+        </button>
+        <div class="paper-body">
+          <h3 lang="en"><span class="venue conference">ICLR 2027</span> <a href="https://arxiv.org/abs/2609.03528" target="_blank" rel="noopener noreferrer">LeanGRPO: Eliminating Redundant Recomputation in Diffusion RL</a></h3>
+          <p class="authors" lang="en"><strong>Sijie Wang</strong>, <span>Zhiqiang Tan</span>, <span>Xinrui Yang</span>, <span>Shaohuai Shi</span></p>
+          <div class="actions">
+            <a href="https://arxiv.org/pdf/2609.03528" target="_blank" rel="noopener noreferrer"><svg class="icon icon-file" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 12h8M8 16h6"/></svg>Paper</a>
+            <a href="https://github.com/coderwayne3025/LeanGRPO" target="_blank" rel="noopener noreferrer"><svg class="icon icon-code" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6.5 6.5-5 5.5 5 5.5m11-11 5 5.5-5 5.5M14 4l-4 16"/></svg>Code</a>
+            <button class="summary-button" aria-controls="leangrpo-summary" aria-expanded="false"><svg class="icon icon-plus" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path class="horizontal" d="M7.75 12h8.5"/><path class="vertical" d="M12 7.75v8.5"/></svg>Summary</button>
+            <button class="cite" aria-haspopup="dialog" data-name="LeanGRPO"><svg class="icon icon-cite" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6H6a3 3 0 0 0-3 3v4h5q0 4-4 5M21 6h-4a3 3 0 0 0-3 3v4h5q0 4-4 5"/><path d="M10 6v7q0 6-6 7v-2m17-12v7q0 6-6 7v-2"/></svg>BibTeX</button>
+          </div>
+          <template>@inproceedings{wang2027leangrpo,
+  title = {{LeanGRPO: Eliminating Redundant Recomputation in Diffusion RL}},
+  author = {Wang, Sijie and Tan, Zhiqiang and Yang, Xinrui and Shi, Shaohuai},
+  year = {2027},
+  booktitle = {International Conference on Learning Representations},
+  url = {https://arxiv.org/abs/2609.03528}
+}</template>
+        </div>
+        <p class="summary" id="leangrpo-summary" hidden>On-policy diffusion RL often runs the same forward pass twice, once during generation and again during the policy update. We avoid the second pass by saving the computation graph or by computing gradients early and reweighting them when rewards arrive. This speeds up end-to-end training by up to 1.83× without changing the optimization objective.</p>
+      </article>
+      <article id="placemoe" class="paper">
+        <button class="figure" data-name="PlaceMoE" data-description="Figure 3 · How expert placement and token routing affect communication and computation" aria-label="Enlarge figure from PlaceMoE" aria-haspopup="dialog">
+          <img src="assets/placemoe.png" alt="How expert placement and token routing affect communication and computation" loading="eager"><svg class="icon icon-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5M7 10.5h7M10.5 7v7"/></svg>
+        </button>
+        <div class="paper-body">
+          <h3 lang="en"><span class="venue conference">INFOCOM 2027</span> <a href="https://arxiv.org/abs/2610.14798" target="_blank" rel="noopener noreferrer">PlaceMoE: Accelerating MoE Training through Expert Placement and Replica Coordination</a></h3>
+          <p class="authors" lang="en"><span>Zhiqiang Tan</span>, <span>Maoxin Wang</span>, <span>Wenxiang Lin</span>, <strong>Sijie Wang</strong>, <span>Qiang Wang</span>, <span>Shaohuai Shi</span>, <span>Bo Li</span></p>
+          <div class="actions">
+            <a href="https://arxiv.org/pdf/2610.14798" target="_blank" rel="noopener noreferrer"><svg class="icon icon-file" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 12h8M8 16h6"/></svg>Paper</a>
+            
+            <button class="summary-button" aria-controls="placemoe-summary" aria-expanded="false"><svg class="icon icon-plus" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path class="horizontal" d="M7.75 12h8.5"/><path class="vertical" d="M12 7.75v8.5"/></svg>Summary</button>
+            <button class="cite" aria-haspopup="dialog" data-name="PlaceMoE"><svg class="icon icon-cite" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6H6a3 3 0 0 0-3 3v4h5q0 4-4 5M21 6h-4a3 3 0 0 0-3 3v4h5q0 4-4 5"/><path d="M10 6v7q0 6-6 7v-2m17-12v7q0 6-6 7v-2"/></svg>BibTeX</button>
+          </div>
+          <template>@inproceedings{tan2027placemoe,
+  title = {{PlaceMoE: Accelerating MoE Training through Expert Placement and Replica Coordination}},
+  author = {Tan, Zhiqiang and Wang, Maoxin and Lin, Wenxiang and Wang, Sijie and Wang, Qiang and Shi, Shaohuai and Li, Bo},
+  year = {2027},
+  booktitle = {IEEE INFOCOM 2027 - IEEE Conference on Computer Communications},
+  url = {https://arxiv.org/abs/2610.14798}
+}</template>
+        </div>
+        <p class="summary" id="placemoe-summary" hidden>In distributed mixture-of-experts training, the placement of expert replicas affects both network traffic and the work each device performs. PlaceMoE jointly decides where to place replicas and which replica should process each token. On clusters of 32 GPUs and 64 NPUs, it sped up end-to-end training by 1.74–2.33× compared with VeOmni.</p>
+      </article>
+      <article id="pipedit" class="paper">
+        <button class="figure" data-name="PipeDiT" data-description="Figure 1 · How a text prompt and noise become a video through denoising and decoding" aria-label="Enlarge figure from PipeDiT" aria-haspopup="dialog">
+          <img src="assets/pipedit.png" alt="How a text prompt and noise become a video through denoising and decoding" loading="lazy"><svg class="icon icon-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5M7 10.5h7M10.5 7v7"/></svg>
+        </button>
+        <div class="paper-body">
+          <h3 lang="en"><span class="venue conference">AAAI 2026</span> <a href="https://arxiv.org/abs/2511.12056" target="_blank" rel="noopener noreferrer">PipeDiT: Accelerating Diffusion Transformers in Video Generation with Task Pipelining and Model Decoupling</a></h3>
+          <p class="authors" lang="en"><strong>Sijie Wang</strong>, <span>Qiang Wang</span>, <span>Shaohuai Shi</span></p>
+          <div class="actions">
+            <a href="https://arxiv.org/pdf/2511.12056" target="_blank" rel="noopener noreferrer"><svg class="icon icon-file" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 12h8M8 16h6"/></svg>Paper</a>
+            
+            <button class="summary-button" aria-controls="pipedit-summary" aria-expanded="false"><svg class="icon icon-plus" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path class="horizontal" d="M7.75 12h8.5"/><path class="vertical" d="M12 7.75v8.5"/></svg>Summary</button>
+            <button class="cite" aria-haspopup="dialog" data-name="PipeDiT"><svg class="icon icon-cite" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6H6a3 3 0 0 0-3 3v4h5q0 4-4 5M21 6h-4a3 3 0 0 0-3 3v4h5q0 4-4 5"/><path d="M10 6v7q0 6-6 7v-2m17-12v7q0 6-6 7v-2"/></svg>BibTeX</button>
+          </div>
+          <template>@article{wang2026pipedit,
+  title = {{PipeDiT: Accelerating Diffusion Transformers in Video Generation with Task Pipelining and Model Decoupling}},
+  author = {Wang, Sijie and Wang, Qiang and Shi, Shaohuai},
+  year = {2026},
+  journal = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  volume = {40},
+  number = {12},
+  pages = {10092--10100},
+  doi = {10.1609/aaai.v40i12.37976}
+}</template>
+        </div>
+        <p class="summary" id="pipedit-summary" hidden>We split denoising and video decoding across two groups of GPUs. While one group decodes a video, the other can start processing the next prompt. Overlapping communication with attention computation and sharing attention work between the groups sped up video generation by up to 4.02× on OpenSoraPlan and HunyuanVideo.</p>
+      </article>
+      <article id="coroll" class="paper">
+        <button class="figure" data-name="CoRoll" data-description="Figure 5 · CoRoll architecture for scheduling trajectories and sharing weights across policy versions" aria-label="Enlarge figure from CoRoll" aria-haspopup="dialog">
+          <img src="assets/coroll.png" alt="CoRoll architecture for scheduling trajectories and sharing weights across policy versions" loading="lazy"><svg class="icon icon-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5M7 10.5h7M10.5 7v7"/></svg>
+        </button>
+        <div class="paper-body">
+          <h3 lang="en"><span class="venue ">arXiv 2026</span> <a href="https://arxiv.org/abs/2612.16393" target="_blank" rel="noopener noreferrer">CoRoll: Fast and Memory-Efficient Mixed-Version Rollout for Asynchronous RL Post-Training</a></h3>
+          <p class="authors" lang="en"><span>Zhiqiang Tan</span>, <strong>Sijie Wang</strong>, <span>Wenxiang Lin</span>, <span>Shaohuai Shi</span></p>
+          <div class="actions">
+            <a href="https://arxiv.org/pdf/2612.16393" target="_blank" rel="noopener noreferrer"><svg class="icon icon-file" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 12h8M8 16h6"/></svg>Paper</a>
+            
+            <button class="summary-button" aria-controls="coroll-summary" aria-expanded="false"><svg class="icon icon-plus" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path class="horizontal" d="M7.75 12h8.5"/><path class="vertical" d="M12 7.75v8.5"/></svg>Summary</button>
+            <button class="cite" aria-haspopup="dialog" data-name="CoRoll"><svg class="icon icon-cite" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6H6a3 3 0 0 0-3 3v4h5q0 4-4 5M21 6h-4a3 3 0 0 0-3 3v4h5q0 4-4 5"/><path d="M10 6v7q0 6-6 7v-2m17-12v7q0 6-6 7v-2"/></svg>BibTeX</button>
+          </div>
+          <template>@misc{tan2026coroll,
+  title = {{CoRoll: Fast and Memory-Efficient Mixed-Version Rollout for Asynchronous RL Post-Training}},
+  author = {Tan, Zhiqiang and Wang, Sijie and Lin, Wenxiang and Shi, Shaohuai},
+  year = {2026},
+  eprint = {2612.16393},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2612.16393}
+}</template>
+        </div>
+        <p class="summary" id="coroll-summary" hidden>When a new policy arrives during asynchronous RL training, some GPUs are still decoding long responses under an older policy. CoRoll fills free batch slots with new requests while keeping each response on its original policy. It stores only the weight changes between versions. Throughput reached up to 2.90× that of Laminar and 2.53× that of PSRL on math and coding workloads.</p>
+      </article>
+      <article id="digenrl" class="paper">
+        <button class="figure" data-name="DigenRL" data-description="Figure 4 · How idle training GPUs assist generation in DigenRL" aria-label="Enlarge figure from DigenRL" aria-haspopup="dialog">
+          <img src="assets/digenrl.png" alt="How idle training GPUs assist generation in DigenRL" loading="lazy"><svg class="icon icon-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5M7 10.5h7M10.5 7v7"/></svg>
+        </button>
+        <div class="paper-body">
+          <h3 lang="en"><span class="venue ">arXiv 2026</span> <a href="https://arxiv.org/abs/2606.24369" target="_blank" rel="noopener noreferrer">Accelerating Disaggregated RL for Visual Generative LLMs with Diffusion-Based Parallelism and Trainer-Assisted Generation</a></h3>
+          <p class="authors" lang="en"><strong>Sijie Wang</strong>, <span>Zhengyu Qing</span>, <span>Zhiqiang Tan</span>, <span>Yiming Yin</span>, <span>Yeqing Zhang</span>, <span>Yaoyuan Wang</span>, <span>Qiang Wang</span>, <span>Xiaowen Chu</span>, <span>Shaohuai Shi</span></p>
+          <div class="actions">
+            <a href="https://arxiv.org/pdf/2606.24369" target="_blank" rel="noopener noreferrer"><svg class="icon icon-file" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 12h8M8 16h6"/></svg>Paper</a>
+            
+            <button class="summary-button" aria-controls="digenrl-summary" aria-expanded="false"><svg class="icon icon-plus" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path class="horizontal" d="M7.75 12h8.5"/><path class="vertical" d="M12 7.75v8.5"/></svg>Summary</button>
+            <button class="cite" aria-haspopup="dialog" data-name="DigenRL"><svg class="icon icon-cite" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6H6a3 3 0 0 0-3 3v4h5q0 4-4 5M21 6h-4a3 3 0 0 0-3 3v4h5q0 4-4 5"/><path d="M10 6v7q0 6-6 7v-2m17-12v7q0 6-6 7v-2"/></svg>BibTeX</button>
+          </div>
+          <template>@misc{wang2026digenrl,
+  title = {{Accelerating Disaggregated RL for Visual Generative LLMs with Diffusion-Based Parallelism and Trainer-Assisted Generation}},
+  author = {Wang, Sijie and Qing, Zhengyu and Tan, Zhiqiang and Yin, Yiming and Zhang, Yeqing and Wang, Yaoyuan and Wang, Qiang and Chu, Xiaowen and Shi, Shaohuai},
+  year = {2026},
+  eprint = {2606.24369},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2606.24369}
+}</template>
+        </div>
+        <p class="summary" id="digenrl-summary" hidden>DigenRL runs generation and training on separate GPU pools so each can scale independently. We pipeline the two stages, parallelize training across diffusion timesteps and let idle training GPUs help with generation. Across four image and video models, throughput reached 1.56–2.10× that of veRL-Omni.</p>
+      </article>
+      <article id="bidirl" class="paper">
+        <button class="figure" data-name="BiDiRL" data-description="Figure 3 · BiDiRL planner, profiler and scheduler connecting the rollout and training pools" aria-label="Enlarge figure from BiDiRL" aria-haspopup="dialog">
+          <img src="assets/bidirl.png" alt="BiDiRL planner, profiler and scheduler connecting the rollout and training pools" loading="lazy"><svg class="icon icon-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5M7 10.5h7M10.5 7v7"/></svg>
+        </button>
+        <div class="paper-body">
+          <h3 lang="en"><span class="venue ">arXiv 2026</span> <a href="https://arxiv.org/abs/2607.09207" target="_blank" rel="noopener noreferrer">Bidirectional Resource Scheduling for Disaggregated and Asynchronous RL Post-Training</a></h3>
+          <p class="authors" lang="en"><span>Zhiqiang Tan</span>, <span>Maoxin Wang</span>, <strong>Sijie Wang</strong>, <span>Yiming Yin</span>, <span>Qiang Wang</span>, <span>Xiaowen Chu</span>, <span>Shaohuai Shi</span></p>
+          <div class="actions">
+            <a href="https://arxiv.org/pdf/2607.09207" target="_blank" rel="noopener noreferrer"><svg class="icon icon-file" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 12h8M8 16h6"/></svg>Paper</a>
+            
+            <button class="summary-button" aria-controls="bidirl-summary" aria-expanded="false"><svg class="icon icon-plus" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path class="horizontal" d="M7.75 12h8.5"/><path class="vertical" d="M12 7.75v8.5"/></svg>Summary</button>
+            <button class="cite" aria-haspopup="dialog" data-name="BiDiRL"><svg class="icon icon-cite" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6H6a3 3 0 0 0-3 3v4h5q0 4-4 5M21 6h-4a3 3 0 0 0-3 3v4h5q0 4-4 5"/><path d="M10 6v7q0 6-6 7v-2m17-12v7q0 6-6 7v-2"/></svg>BibTeX</button>
+          </div>
+          <template>@misc{tan2026bidirl,
+  title = {{Bidirectional Resource Scheduling for Disaggregated and Asynchronous RL Post-Training}},
+  author = {Tan, Zhiqiang and Wang, Maoxin and Wang, Sijie and Yin, Yiming and Wang, Qiang and Chu, Xiaowen and Shi, Shaohuai},
+  year = {2026},
+  eprint = {2607.09207},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2607.09207}
+}</template>
+        </div>
+        <p class="summary" id="bidirl-summary" hidden>As generation lengths change, either the rollout workers or the training workers can become a bottleneck. BiDiRL lets each side borrow idle GPUs from the other. In our experiments on A6000 and H100 GPUs, this improved training throughput by up to 1.94× while preserving convergence.</p>
+      </article>
+      </section>
+      <section id="education">
+        <h2>Education</h2>
+        <ul class="education">
+          <li>
+            <svg class="icon icon-study" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m2 9 10-5 10 5-10 5ZM5.5 11v5.5q6.5 5 13 0V11M22 9v7"/></svg>
+            <div><h3><a href="https://en.hitsz.edu.cn/" target="_blank" rel="noopener noreferrer">Harbin Institute of Technology, Shenzhen</a></h3>
+              <p>Ph.D. in Computer Technology</p></div>
+            <div class="dates">Sep 2025 – Present<small>Expected Jun 2030</small></div>
+          </li>
+          <li>
+            <svg class="icon icon-study" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m2 9 10-5 10 5-10 5ZM5.5 11v5.5q6.5 5 13 0V11M22 9v7"/></svg>
+            <div><h3><a href="https://en.hit.edu.cn/" target="_blank" rel="noopener noreferrer">Harbin Institute of Technology</a></h3>
+              <p>Bachelor’s degree in Computer Science and Technology</p></div>
+            <div class="dates">Sep 2021 – Jun 2025</div>
+          </li>
+          <li>
+            <svg class="icon icon-school" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8.5 12 3l10 5.5H2ZM3 21h18M5 18h14M6 9v9m4-9v9m4-9v9m4-9v9"/></svg>
+            <div><h3><a href="https://www.kaist.ac.kr/en/" target="_blank" rel="noopener noreferrer">Korea Advanced Institute of Science and Technology (KAIST)</a></h3>
+              <p>Exchange student in Computer Science</p></div>
+            <div class="dates">Aug 2023 – Jan 2024</div>
+          </li>
+        </ul>
+      </section>
+    </main>
+  </div>
+  <footer><div class="wrap">© 2026 Sijie Wang<a href="#home">Back to top</a></div></footer>
+  <dialog class="lightbox" aria-labelledby="figure-title">
+    <div class="dialog-head"><h3 id="figure-title"></h3><button class="close" aria-label="Close"><svg class="icon icon-cross" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M6 18L18 6"/></svg></button></div>
+    <img alt="">
+    <p></p>
+  </dialog>
+  <dialog class="citation" aria-labelledby="cite-title">
+    <div class="dialog-head"><h3 id="cite-title"></h3><button class="close" aria-label="Close"><svg class="icon icon-cross" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M6 18L18 6"/></svg></button></div>
+    <pre tabindex="0"></pre>
+    <button class="copy-citation"><svg class="icon icon-copy" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="13" height="14" rx="2"/><path d="M4.5 16H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v.5"/></svg>Copy BibTeX</button>
+  </dialog>
+  <div role="status" id="notice"></div>
+</body>
+</html>
